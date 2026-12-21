@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Task 1/Binary Search/src"/>
+	<classpathentry kind="src" path="Task 1/BinarySearch(Task1)Basic Search in Sorted Array/src"/>
+	<classpathentry kind="src" path="Task 1/BinarySearch(task2)FirstAndLastOccurrence/src"/>
+	<classpathentry kind="src" path="Task 1/InputArray/src"/>
+	<classpathentry kind="src" path="Task 1/LinearSearch/src"/>
+	<classpathentry kind="src" path="Task 1/Linear Search(task 2) Count Frequency + Position Tracking/src"/>
+	<classpathentry kind="src" path="Task 1/Linear Search(Tasks 1) Student Roll Number Search/src"/>
+	<classpathentry kind="src" path="Task 1/MaximumElement/src"/>
+	<classpathentry kind="src" path="Task 1/SimpleProgram/src"/>
+	<classpathentry kind="src" path="Task 1/SumOfArray/src"/>
+	<classpathentry kind="src" path="Task 1/Task1 Reverse an Array/src"/>
+	<classpathentry kind="src" path="Task 1/Task2 Find Minimum and Search Element/src"/>
+	<classpathentry kind="output" path="Task 1/Binary Search/bin"/>
+</classpath>
